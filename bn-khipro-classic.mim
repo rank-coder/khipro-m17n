@@ -1078,7 +1078,7 @@ PLEASE READ THE DOCUMENTATION ON OUR WEBSITE TO BEST USE THE LAYOUT.
 		(lowercaseIdentity (move @-) (delete @-) (move @>) (shift blind_state2))
 		(uppercaseIdentity (move @-) (delete @-) (move @>) (shift blind_state2))
 		(digitsIdentity (move @-) (delete @-) (move @>) (shift blind_state2))
-		(symbolsIdentity)
+		(symbolsIdentity (move @-) (delete @-) (move @>) (shift blind_state2))
 		(prithayok (move @-) (delete @-) (move @>) (shift blind_state2))
 		(blinder)
 		(symbolsNoIdentity (move @-) (delete @-) (move @>) (shift blind_state2))
